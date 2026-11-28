@@ -924,6 +924,46 @@ window.proceduresGuideData = {
           <p>عند الأطفال ذوي الشلل الدماغي والأمراض العصبية العضلية، يميل الورك للخروج من التجويف تدريجياً بسبب التشنّج وضعف العضلات وقلة الوقوف. إعادة البناء عملية شاملة تُجرى في جلسة واحدة وتجمع عادةً بين: إرخاء العضلات المشدودة، وقطع عظمي في أعلى الفخذ لإعادة توجيهه وتقصيره، وقطع عظمي في الحوض لتعميق التجويف.</p>
         </div>
 
+        <h3>6 فيديوهات قصيرة</h3>
+        <div class="video-reels">
+          <div class="video-container is-reel">
+            <video controls preload="none" playsinline poster="videos/hip-recon-1-why-surgery-ar-poster.jpg">
+              <source src="videos/hip-recon-1-why-surgery-ar.mp4" type="video/mp4" />
+            </video>
+            <div class="illustration-caption">1. لماذا يحتاج طفلكِ عملية الورك؟</div>
+          </div>
+          <div class="video-container is-reel">
+            <video controls preload="none" playsinline poster="videos/hip-recon-2-the-operation-ar-poster.jpg">
+              <source src="videos/hip-recon-2-the-operation-ar.mp4" type="video/mp4" />
+            </video>
+            <div class="illustration-caption">2. ماذا يحدث في العملية؟</div>
+          </div>
+          <div class="video-container is-reel">
+            <video controls preload="none" playsinline poster="videos/hip-recon-3-risks-ar-poster.jpg">
+              <source src="videos/hip-recon-3-risks-ar.mp4" type="video/mp4" />
+            </video>
+            <div class="illustration-caption">3. ما مخاطر العملية؟</div>
+          </div>
+          <div class="video-container is-reel">
+            <video controls preload="none" playsinline poster="videos/hip-recon-4-hospital-ar-poster.jpg">
+              <source src="videos/hip-recon-4-hospital-ar.mp4" type="video/mp4" />
+            </video>
+            <div class="illustration-caption">4. أيام المستشفى بعد العملية</div>
+          </div>
+          <div class="video-container is-reel">
+            <video controls preload="none" playsinline poster="videos/hip-recon-5-home-ar-poster.jpg">
+              <source src="videos/hip-recon-5-home-ar.mp4" type="video/mp4" />
+            </video>
+            <div class="illustration-caption">5. العناية بطفلكِ في البيت</div>
+          </div>
+          <div class="video-container is-reel">
+            <video controls preload="none" playsinline poster="videos/hip-recon-6-follow-up-warning-signs-ar-poster.jpg">
+              <source src="videos/hip-recon-6-follow-up-warning-signs-ar.mp4" type="video/mp4" />
+            </video>
+            <div class="illustration-caption">6. المتابعة وعلامات الخطر</div>
+          </div>
+        </div>
+
         <div class="info-box tip">
           <div class="info-box-icon">🎯</div>
           <div class="info-box-content">
