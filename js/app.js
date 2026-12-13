@@ -7,7 +7,7 @@
     'use strict';
 
     // Who prepares and reviews the portal. Shown quietly under each topic, on Home and on the About page.
-    const EDITOR = { name: 'د. موسى الأحمري', role: 'استشاري جراحة عظام الأطفال', updated: 'أكتوبر 2026' };
+    const EDITOR = { name: 'د. موسى الأحمري', role: 'استشاري جراحة عظام الأطفال', updated: 'ديسمبر 2026' };
 
     // ---- App State ----
     const state = {
